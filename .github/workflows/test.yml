@@ -1,0 +1,23 @@
+name: Tests and demo
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python app.py --demo --output output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo-report
+          path: output/
+          retention-days: 7

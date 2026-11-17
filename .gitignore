@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+build/
+dist/
+*.spec
+output/
+*.vvp
+*.vcd
+*.so
+*.dll
+*.exe

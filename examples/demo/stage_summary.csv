@@ -1,0 +1,4 @@
+﻿stage,inspected_packs,first_pass_packs,latest_pass_packs,first_pass_yield_pct,latest_pass_yield_pct,inspection_events
+assembly,24,23,24,95.8333,100.0,25
+weld,24,20,23,83.3333,95.8333,27
+eol,22,20,21,90.9091,95.4545,23

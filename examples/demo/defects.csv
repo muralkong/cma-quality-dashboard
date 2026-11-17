@@ -1,0 +1,4 @@
+﻿defect_code,failed_events,affected_packs
+MISSING_INSULATION,1,1
+VOLTAGE_DEVIATION,2,2
+WELD_RESISTANCE_HIGH,4,4

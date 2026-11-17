@@ -70,3 +70,9 @@ DDL 전체는 `schema.sql`과 `app.py`의 `SCHEMA`에 포함됩니다. 팩·셀 
 `report.html`, `packs/*.html`, 팩·공정·불량·일별 CSV, `results.json`을 출력합니다. 데모 모드에서는 DB도 출력합니다. 상세 HTML 링크를 유지하려면 보고서 디렉터리 전체를 함께 이동하십시오.
 
 테스트는 재검사에 따른 분모 중복 방지, 첫/최종 결과 분리, 미완료 팩 처리, 시도 번호 순서, 날짜 포함 범위, 셀 LOT 조인, 중복 셀 할당 제약과 읽기 전용 접근을 확인합니다. MES/PLC 직접 연결, 사용자 인증, 동시 입력·승인, 감사 추적은 구현 범위 밖이며 실제 생산 시스템으로 운영 검증한 결과가 아닙니다.
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/cma-quality-dashboard/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/cma-quality-dashboard/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `cma-quality-dashboard-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.

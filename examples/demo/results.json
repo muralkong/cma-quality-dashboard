@@ -1,0 +1,835 @@
+{
+  "summary": {
+    "total_packs": 24,
+    "completed_packs": 22,
+    "pending_pipeline_packs": 2,
+    "first_pass_packs": 15,
+    "final_pass_packs": 20,
+    "first_pass_yield_pct": 68.1818,
+    "final_pass_yield_pct": 90.9091,
+    "retested_packs": 5,
+    "inspection_events": 75,
+    "failed_events": 7,
+    "ever_failed_packs": 7
+  },
+  "pack_summary": [
+    {
+      "pack_id": "PACK-0001",
+      "built_at": "2026-01-12T09:00:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0002",
+      "built_at": "2026-01-12T09:06:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0003",
+      "built_at": "2026-01-12T09:12:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": false,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": true,
+      "inspection_count": 4,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "FAIL",
+          "latest": "PASS",
+          "attempts": 2
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0004",
+      "built_at": "2026-01-12T09:18:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0005",
+      "built_at": "2026-01-12T09:24:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0006",
+      "built_at": "2026-01-12T09:30:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": false,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": true,
+      "inspection_count": 4,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "FAIL",
+          "latest": "PASS",
+          "attempts": 2
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0007",
+      "built_at": "2026-01-12T09:36:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0008",
+      "built_at": "2026-01-12T09:42:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": false,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": true,
+      "inspection_count": 4,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "FAIL",
+          "latest": "PASS",
+          "attempts": 2
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0009",
+      "built_at": "2026-01-13T09:00:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0010",
+      "built_at": "2026-01-13T09:06:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0011",
+      "built_at": "2026-01-13T09:12:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0012",
+      "built_at": "2026-01-13T09:18:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": false,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": true,
+      "inspection_count": 4,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "FAIL",
+          "latest": "PASS",
+          "attempts": 2
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0013",
+      "built_at": "2026-01-13T09:24:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0014",
+      "built_at": "2026-01-13T09:30:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0015",
+      "built_at": "2026-01-13T09:36:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0016",
+      "built_at": "2026-01-13T09:42:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": false,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": true,
+      "inspection_count": 4,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "FAIL",
+          "latest": "PASS",
+          "attempts": 2
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0017",
+      "built_at": "2026-01-14T09:00:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0018",
+      "built_at": "2026-01-14T09:06:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0019",
+      "built_at": "2026-01-14T09:12:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": false,
+      "latest_pass": false,
+      "state": "FAIL",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "FAIL",
+          "latest": "FAIL",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0020",
+      "built_at": "2026-01-14T09:18:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": false,
+      "latest_pass": false,
+      "state": "FAIL",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "FAIL",
+          "latest": "FAIL",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0021",
+      "built_at": "2026-01-14T09:24:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0022",
+      "built_at": "2026-01-14T09:30:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": true,
+      "first_pass": true,
+      "latest_pass": true,
+      "state": "PASS",
+      "retested": false,
+      "inspection_count": 3,
+      "missing_stages": [],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0023",
+      "built_at": "2026-01-14T09:36:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": false,
+      "first_pass": false,
+      "latest_pass": false,
+      "state": "PENDING",
+      "retested": false,
+      "inspection_count": 2,
+      "missing_stages": [
+        "eol"
+      ],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": null,
+          "latest": null,
+          "attempts": 0
+        }
+      }
+    },
+    {
+      "pack_id": "PACK-0024",
+      "built_at": "2026-01-14T09:42:00",
+      "model": "DEMO-6CELL",
+      "cell_count": 6,
+      "complete": false,
+      "first_pass": false,
+      "latest_pass": false,
+      "state": "PENDING",
+      "retested": false,
+      "inspection_count": 2,
+      "missing_stages": [
+        "eol"
+      ],
+      "stages": {
+        "assembly": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "weld": {
+          "first": "PASS",
+          "latest": "PASS",
+          "attempts": 1
+        },
+        "eol": {
+          "first": null,
+          "latest": null,
+          "attempts": 0
+        }
+      }
+    }
+  ],
+  "stage_summary": [
+    {
+      "stage": "assembly",
+      "inspected_packs": 24,
+      "first_pass_packs": 23,
+      "latest_pass_packs": 24,
+      "first_pass_yield_pct": 95.8333,
+      "latest_pass_yield_pct": 100.0,
+      "inspection_events": 25
+    },
+    {
+      "stage": "weld",
+      "inspected_packs": 24,
+      "first_pass_packs": 20,
+      "latest_pass_packs": 23,
+      "first_pass_yield_pct": 83.3333,
+      "latest_pass_yield_pct": 95.8333,
+      "inspection_events": 27
+    },
+    {
+      "stage": "eol",
+      "inspected_packs": 22,
+      "first_pass_packs": 20,
+      "latest_pass_packs": 21,
+      "first_pass_yield_pct": 90.9091,
+      "latest_pass_yield_pct": 95.4545,
+      "inspection_events": 23
+    }
+  ],
+  "defects": [
+    {
+      "defect_code": "MISSING_INSULATION",
+      "failed_events": 1,
+      "affected_packs": 1
+    },
+    {
+      "defect_code": "VOLTAGE_DEVIATION",
+      "failed_events": 2,
+      "affected_packs": 2
+    },
+    {
+      "defect_code": "WELD_RESISTANCE_HIGH",
+      "failed_events": 4,
+      "affected_packs": 4
+    }
+  ],
+  "daily": [
+    {
+      "day": "2026-01-12",
+      "produced_packs": 8,
+      "completed_packs": 8,
+      "first_pass_packs": 5,
+      "final_pass_packs": 8,
+      "first_pass_yield_pct": 62.5,
+      "final_pass_yield_pct": 100.0
+    },
+    {
+      "day": "2026-01-13",
+      "produced_packs": 8,
+      "completed_packs": 8,
+      "first_pass_packs": 6,
+      "final_pass_packs": 8,
+      "first_pass_yield_pct": 75.0,
+      "final_pass_yield_pct": 100.0
+    },
+    {
+      "day": "2026-01-14",
+      "produced_packs": 8,
+      "completed_packs": 6,
+      "first_pass_packs": 4,
+      "final_pass_packs": 4,
+      "first_pass_yield_pct": 66.6667,
+      "final_pass_yield_pct": 66.6667
+    }
+  ],
+  "definitions": {
+    "required_stages": [
+      "assembly",
+      "weld",
+      "eol"
+    ],
+    "cohort": "Packs selected by built_at date, inclusive. All available inspection attempts of those packs are included; not an as-of historical snapshot.",
+    "completion": "At least one recorded result in each required stage.",
+    "first_pass_yield": "Packs with first result PASS in all required stages / completed packs.",
+    "final_pass_yield": "Packs with latest attempt PASS in all required stages / completed packs.",
+    "attempt_order": "First/latest use numeric attempt_no per pack and stage, not database row count or timestamp.",
+    "pending": "Packs with missing required stages are shown separately, never silently counted as passes.",
+    "defect_counts": "Failed events and unique affected packs are distinct measures."
+  },
+  "filter": {
+    "start": null,
+    "end": null
+  },
+  "data_origin": "Synthetic manufacturing demonstration; no real production or customer records."
+}
